@@ -117,7 +117,21 @@
     @media(max-width:900px){.hero-redesign{grid-template-columns:1fr;gap:42px;padding:60px 0}.hero-portrait-wrap{width:min(68vw,360px)}.hero-intro{text-align:center}.hero-rule{margin-left:auto;margin-right:auto}.hero-intro .hero-copy{margin:auto}.tech-pills,.hero-redesign .hero-actions{justify-content:center}.hero-socials{border-left:0;padding-left:0;margin-left:4px}}
     @media(max-width:600px){.hero-redesign{padding:44px 0 60px;gap:30px}.hero-portrait-wrap{width:min(76vw,300px)}.hero-intro h1{font-size:clamp(43px,11vw,62px);white-space:normal}.hello-pill{font-size:18px;padding:7px 18px}.hero-role{font-size:17px}.tech-pills{gap:7px;margin-bottom:25px}.tech-pills span{font-size:12px;padding:8px 12px}.hero-redesign .hero-actions{flex-direction:column}.hero-redesign .btn{width:100%;max-width:300px}.hero-socials{margin-top:8px}.hero-socials a{width:43px;height:43px}}
 
-  </style>
+  
+/* Remove blinking cursor after the name */
+.hero h1::after,
+.hero h1 em::after,
+.typing-cursor,
+.cursor-blink,
+.typewriter-cursor,
+.caret {
+    content: none !important;
+    display: none !important;
+    animation: none !important;
+    border-right: none !important;
+}
+
+</style>
 </head>
 <body>
 <header>
